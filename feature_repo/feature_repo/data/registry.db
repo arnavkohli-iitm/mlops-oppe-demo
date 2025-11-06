@@ -1,0 +1,27 @@
+
+`
+@
+iris_idThe ID of an Iris plant"iris_idJiris_pipeline_feast
+ò¯²ÈÈ›òõ¡Ç²ÈàÛºÓ
+J
+*
+__dummy"
+__dummy_idJiris_pipeline_feast
+ò¯²Èàıõ¡Ç²È°ÁÈÓ1"$8e33c3ca-eef3-46f8-a9e6-84a60f07f03e*£Ç²È€·²2ƒ
+¦
+iris_featuresiris_pipeline_feastiris_id"
+sepal_length"
+sepal_width"
+petal_length"
+petal_width"
+species2€ç„:îevent_timestamp*created_timestampb5
+3warm-cycle-351713.iris_feast_store.iris_data_sourceŠ9feast.infra.offline_stores.bigquery_source.BigQuerySource¢3warm-cycle-351713.iris_feast_store.iris_data_source’œÇ²ÈÈúâÔ"¡Ç²Èˆ¢ÁÑ@RFeatures for the Iris datasetb
+iris_idX
+ò¯²Èˆö¿õ£Ç²ÈĞ ğ±
+«Ê­¹ ­Àñ«±²È ­Àñ
+¡à­¹Ğ˜ÑØ¡Ç²ÈèÑØbƒevent_timestamp*created_timestampb5
+3warm-cycle-351713.iris_feast_store.iris_data_sourceŠ9feast.infra.offline_stores.bigquery_source.BigQuerySource¢3warm-cycle-351713.iris_feast_store.iris_data_sourceªiris_pipeline_feast’î¯²È€¢Â"ò¯²Èˆæñôz;
+iris_pipeline_feast$423e6d0f-0a9c-4de6-9290-78b94d5f3aa6Š5
+
+iris_pipeline_feast
+ò¯²È¨·‹õò¯²È¨·‹õ

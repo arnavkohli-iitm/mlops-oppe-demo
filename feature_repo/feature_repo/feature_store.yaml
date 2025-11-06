@@ -1,0 +1,10 @@
+project: iris_pipeline_feast
+registry: data/registry.db # OK to keep this local and in git
+provider: gcp
+offline_store:
+    type: bigquery
+    project_id: warm-cycle-351713
+    dataset: iris_feast_store # The dataset you created in Phase 1
+online_store:
+    type: sqlite
+    path: data/online_store.db # OK to keep this local
