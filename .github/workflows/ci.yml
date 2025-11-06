@@ -30,13 +30,11 @@ jobs:
         uses: iterative/setup-cml@v2
 
       - name: Authenticate Google Cloud
-        run: |
-          echo "${{ secrets.GCS_SA_KEY }}" | base64 -d > gcs-key.json
-          echo "GOOGLE_APPLICATION_CREDENTIALS=$(pwd)/gcs-key.json" >> $GITHUB_ENV
+        uses: 'google-github-actions/auth@v2'
+        with:
+          credentials_json: '${{ secrets.GCS_SA_KEY }}'
 
       - name: Fetch DVC data and model
-        env:
-          GOOGLE_APPLICATION_CREDENTIALS: ${{ env.GOOGLE_APPLICATION_CREDENTIALS }}
         run: |
           dvc pull
 
@@ -48,8 +46,6 @@ jobs:
 
       - name: Generate Sanity Test Report
         if: always() && github.event_name == 'pull_request'
-        env:
-          GOOGLE_APPLICATION_CREDENTIALS: ${{ env.GOOGLE_APPLICATION_CREDENTIALS }}
         run: |
           echo "## 🤖 MLOps Sanity Test Report" > report.md
           echo "" >> report.md
